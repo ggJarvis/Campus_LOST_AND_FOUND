@@ -1,0 +1,34 @@
+# Node
+node_modules/
+build/
+
+# Java
+target/
+*.class
+*.jar
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+
+# Eclipse / IDE
+.metadata/
+.settings/
+.classpath
+.project
+
+# Java build
+target/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+build/
+
